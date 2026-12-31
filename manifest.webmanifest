@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "LarrysPiVideoOSC Player",
+  "short_name": "OSC Player",
+  "description": "Obre les preses gravades amb LarrysPiVideoOSC per revisar-les, anotar-les, corregir-les, fer-ne el render i desar-les.",
+  "start_url": "./#revision",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0A0A0A",
+  "theme_color": "#111111",
+  "lang": "ca",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
