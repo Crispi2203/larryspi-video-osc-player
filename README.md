@@ -2,6 +2,8 @@
 
 Versión sencilla de **LarrysPiVideoOSC** para **ver, anotar, corregir y exportar** las tomas grabadas con LarrysPiVideoOSC. No graba: no usa la cámara, el audio, el OSC ni el puente. Funciona en el navegador del ordenador, la tableta o el móvil, también sin internet una vez abierta.
 
+**Abrir el Player:** https://crispi2203.github.io/larryspi-video-osc-player/ · LarrysPiVideoOSC (para grabar): https://video.larryspi.com
+
 ## Pestañas
 
 | Pestaña | Qué hace |
