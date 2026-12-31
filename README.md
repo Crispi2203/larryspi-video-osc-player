@@ -22,6 +22,12 @@ Versión sencilla de **LarrysPiVideoOSC** para **ver, anotar, corregir y exporta
 
 Las etiquetas de las notas del proyecto llegan con su nombre, color y sitio. Lo que corrijas en el Player (órdenes, notas, miniaturas) se puede exportar otra vez como **Proyecto (.json)** y abrir de nuevo en LarrysPiVideoOSC con **Importar vídeo y registro**.
 
+## App de Android (APK)
+
+**Descarga:** https://github.com/Crispi2203/larryspi-video-osc/releases/download/apk-player/LarrysPiVideoOSC-Player.apk
+
+En el móvil o la tableta aparece como **OSC Player**, con el icono del botón de reproducir. Se instala junto a LarrysPiVideoOSC (son apps distintas), no pide permiso de cámara ni de micrófono y avisa cuando hay una versión nueva; **Guardar › Actualizaciones de la app** permite comprobarlo o desactivar el aviso. La primera vez, Android pide permiso para instalar apps de esta fuente.
+
 ## Sin internet
 
 La primera vez que se abre, el Player se guarda en el dispositivo y después funciona sin conexión. También se puede instalar como app (en Chrome o Edge, «Instalar»; en iPhone, Compartir › Añadir a pantalla de inicio).
