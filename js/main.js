@@ -1502,6 +1502,8 @@ async function maybeStartCamera() {
 /** Marques del Player: les etiquetes de les notes i si la presa oberta té timecode extern gravat */
 function wirePlayer() {
   $('#btnPlayerTags').addEventListener('click', () => openTagsDialog());
+  // A l'APK del Player, «Actualitzacions de l'app» va a Desar (no hi ha pestanya Drivers)
+  $('#tab-desar').append($('#updateGroup'));
   review.addEventListener('take', updateExtTcInfo);
   store.on('overlay.extTc', updateExtTcInfo);
   updateExtTcInfo();
@@ -1575,8 +1577,8 @@ async function init() {
     timecode.apply();
     renderTcTab();
     maybeStartCamera();
-    updater.start();
   }
+  updater.start(); // només a l'APK (també la del Player)
   review.refresh();
   if (!IS_PLAYER) requestAnimationFrame(liveLoop);
   // Para pruebas y depuración desde la consola

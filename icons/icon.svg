@@ -9,6 +9,6 @@
     <rect width="512" height="512" fill="#111111"/>
     <rect y="420" width="512" height="92" fill="url(#hz)"/>
     <circle cx="256" cy="214" r="138" fill="none" stroke="#FFC400" stroke-width="28"/>
-    <circle cx="256" cy="214" r="88" fill="#FF3B30"/>
+    <path d="M346.0 214.0 L220.0 141.3 L220.0 286.7 Z" fill="#FF3B30" stroke="#FF3B30" stroke-width="22" stroke-linejoin="round"/>
   </g>
 </svg>
